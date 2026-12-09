@@ -1,0 +1,1 @@
+Shared base for the FabricQ Education modules. Switches off the usage reporting that `openeducat_core` sends to its vendor: the daily scheduled action is deactivated and the reporting methods send nothing.

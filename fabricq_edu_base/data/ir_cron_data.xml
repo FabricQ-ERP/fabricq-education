@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Deactivate the daily usage report defined by openeducat_core. -->
+    <record id="openeducat_core.ir_cron_module_update_notification_openeducat" model="ir.cron">
+        <field name="active" eval="False"/>
+    </record>
+</odoo>
